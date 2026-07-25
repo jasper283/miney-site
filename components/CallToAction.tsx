@@ -1,6 +1,7 @@
 import { AppStoreLink } from '@/components/AppStoreLink'
 import { CircleBackground } from '@/components/CircleBackground'
 import { Container } from '@/components/Container'
+import { GooglePlayLink } from '@/components/GooglePlayLink'
 
 export function CallToAction() {
   return (
@@ -21,8 +22,9 @@ export function CallToAction() {
             account today to start tracking expenses, income, budgets, and
             assets in one place.
           </p>
-          <div className="mt-8 flex justify-center">
-            <AppStoreLink color="white" />
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <AppStoreLink />
+            <GooglePlayLink />
           </div>
         </div>
       </Container>

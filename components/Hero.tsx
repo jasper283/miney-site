@@ -3,6 +3,7 @@ import { useId } from 'react'
 
 import { AppStoreLink } from '@/components/AppStoreLink'
 import { Container } from '@/components/Container'
+import { GooglePlayLink } from '@/components/GooglePlayLink'
 import { PhoneFrame } from '@/components/PhoneFrame'
 import heroScreenshot from '@/images/hero.png'
 import logoBetterAuth from '@/images/logos/better-auth.png'
@@ -112,8 +113,9 @@ export function Hero({ copy }: { copy: HeroCopy }) {
               {copy.title}
             </h1>
             <p className="mt-6 text-lg text-gray-600">{copy.description}</p>
-            <div className="mt-8 flex justify-center lg:justify-start">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
               <AppStoreLink />
+              <GooglePlayLink />
             </div>
           </div>
           <div className="relative mt-10 sm:mt-20 lg:col-span-5 lg:row-span-2 lg:mt-0 xl:col-span-6">
