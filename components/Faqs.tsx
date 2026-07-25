@@ -52,9 +52,9 @@ const faqs = [
     //     'Miney Pro adds advanced expense tracking features, including multiple books, support for over 166 currencies, flexible budgeting, receipt photos, refunds, advanced CSV export filters, and detailed transaction tracking with discounts and taxes.'
     // },
     {
-      question: 'Is Miney available on Android?',
+      question: 'Does Miney Pro include a free trial?',
       answer:
-        'Miney is currently available for iPhone on the App Store. The Android version is in final testing and will be released on Google Play soon.'
+        'Yes. The annual Miney Pro subscription includes a 7-day free trial. When the trial ends, it automatically continues as a paid annual subscription unless you cancel. You can cancel at any time.',
     },
   ],
 ]
