@@ -5,6 +5,7 @@ Miney is a clean personal finance app for tracking expenses, income, budgets, as
 This repository contains the public source for the landing page and documentation site for [Miney](https://miney.app), built to introduce the app, explain its personal finance features, and support search discovery for people looking for an expense tracker, budget planner, money manager, asset tracker, or multi-currency finance app.
 
 Download Miney on the App Store: [Miney for iPhone](https://apps.apple.com/us/app/miney/id6738577414).
+Download Miney on Google Play: [Miney for Android](https://play.google.com/store/apps/details?id=app.miney.prod).
 
 ## About Miney
 
