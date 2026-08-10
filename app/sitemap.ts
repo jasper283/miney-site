@@ -15,7 +15,12 @@ function absoluteUrl(path: string) {
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const docsRoutes = source.getPages().map((page) => page.url);
-  const routes = ['/', ...docsRoutes];
+  const toolRoutes = [
+    '/tools/budget-calculator',
+    '/tools/savings-goal-calculator',
+    '/tools/subscription-calculator',
+  ];
+  const routes = ['/', ...toolRoutes, ...docsRoutes];
 
   return routes.map((route) => ({
     url: absoluteUrl(route),

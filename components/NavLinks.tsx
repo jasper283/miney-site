@@ -10,6 +10,7 @@ export function NavLinks() {
 
   return [
     ['Features', '/#features'],
+    ['Tools', '/tools/budget-calculator'],
     ['Docs', '/docs'],
     // ['Reviews', '/#reviews'],
     // ['Pricing', '/#pricing'],

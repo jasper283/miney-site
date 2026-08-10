@@ -110,6 +110,9 @@ export function Header() {
                             <MobileNavLink href="/#features">
                               Features
                             </MobileNavLink>
+                            <MobileNavLink href="/tools/budget-calculator">
+                              Tools
+                            </MobileNavLink>
                             <MobileNavLink href="/docs">
                               Docs
                             </MobileNavLink>
